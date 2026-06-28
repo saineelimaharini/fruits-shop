@@ -1,0 +1,1 @@
+Open index.html or publish on GitHub Pages.
